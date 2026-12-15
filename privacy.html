@@ -105,7 +105,7 @@
         <div class="stars">✦ ☾ ✦</div>
         <h1>Kehmorya</h1>
         <h2>Gizlilik Politikası</h2>
-        <p>Hazırlanma tarihi: 24 Kasım 2026<br>Son güncelleme: 4 Aralık 2026</p>
+        <p>Hazırlanma tarihi: 24 Kasım 2026<br>Son güncelleme: 15 Aralık 2026</p>
     </header>
 
     <section>
@@ -117,8 +117,7 @@
             bir iOS uygulamasıdır.
         </p>
 
-        <p>
-            Veri sorumlusu: İbrahim Yavuz
+        <p>            Veri sorumlusu: İbrahim Yavuz
             <br>
             E-posta:
             <a href="mailto:kehmoryafal@gmail.com">
@@ -136,6 +135,7 @@
             <li><strong>Kahve falı:</strong> Kullanıcının seçtiği fincan fotoğrafı ve oluşturulan yorum, talep edilen analizin hazırlanması için işlenir. Son üç kayıt cihaz üzerinde saklanabilir.</li>
             <li><strong>Tarot ve kartomansi:</strong> Seçilen kartlar ve ilgili metinsel bilgiler, kullanıcı yorum istediğinde yapay zekâ hizmetine gönderilebilir; Tarot için kahve fotoğrafı gönderilmez.</li>
             <li><strong>Astroloji:</strong> Kullanıcının isteğe bağlı girdiği doğum tarihi, saati ve yeri yükselen burcun hesaplanması için kullanılır. Girilen yer adının çözümlemesinde Apple altyapısından yararlanılabilir.</li>
+            <li><strong>Reklam verileri:</strong> Uygulamaya entegre Google Mobile Ads SDK, reklam sunumu, ölçümü ve hata tespiti için otomatik olarak teknik veriler ve etkileşim bilgileri toplayabilir. Ayrıntılar 6. bölümde yer alır.</li>
             <li><strong>Hesap ve güvenlik:</strong> Firebase Authentication tarafından anonim kullanıcı kimliği ve oturumla ilişkili teknik bilgiler işlenebilir. Güvenlik ve hizmetin kötüye kullanımını önleme amaçlarıyla teknik bağlantı verileri de işlenebilir.</li>
             <li><strong>Gizlilik tercihleri:</strong> Fotoğraf analizi izni, bu izinle ilgili tarih bilgileri ve günlük kullanım sınırları uygulamanın tercih ve kullanım mekanizmaları kapsamında cihazda tutulur.</li>
         </ul>
@@ -204,10 +204,16 @@
             <li><strong>Google Firebase Authentication:</strong> Anonim kullanıcı oturumunun oluşturulması, doğrulanması ve yönetilmesi.</li>
             <li><strong>Google Firebase AI Logic / Gemini Developer API:</strong> Kullanıcının başlattığı kahve fotoğrafı analizi ve Tarot/Kartomansi metin yorumlarının üretilmesi.</li>
             <li><strong>Google Firebase App Check ve ilgili altyapı:</strong> Uygulama kaynaklı isteklerin doğrulanmasına ve hizmet güvenliğine yönelik teknik işlemler; fiilen kullanılan sağlayıcı ve koruma ayarları geçerli yapılandırmaya bağlıdır.</li>
+            <li><strong>Google AdMob ve User Messaging Platform (UMP):</strong> Reklam sunumu, ölçümü ve reklam gizliliği tercihlerinin yönetimi.</li>
             <li><strong>Google Cloud Firestore:</strong> Günlük burç yorumlarının uygulamaya sunulması ve bu erişime bağlı teknik işlemler.</li>
             <li><strong>Apple'ın ilgili hizmetleri:</strong> Kullanıcı doğum yeri bilgisi girdiğinde yer adının çözümlenmesi gibi seçili cihaz hizmetleri.</li>
         </ul>
         <p>Bu hizmetlerin işleyişi nedeniyle belirli verilerin Türkiye dışındaki altyapılarda işlenmesi veya yurt dışına aktarılması söz konusu olabilir. Kesin alıcı tüzel kişiler, ülkeler, veri kategorileri ve aktarımların niteliği ilgili hizmet sözleşmeleri ve fiilî veri akışı esas alınarak belirlenmelidir.</p>
+        <h3>Reklamlar ve tercihleriniz</h3>
+        <p>Kehmorya ana ekranında banner, yorumlardan sonra tam ekran reklam gösterebilir. Günlük haklarınız bittiğinde isteğe bağlı olarak ödüllü reklam izleyebilirsiniz. Kazanılan ek haklar ve kullanım sayaçları cihazda tutulur.</p>
+        <p>Google ve yapılandırmaya göre reklam iş ortakları, IP adresi ve bu adresten çıkarılan yaklaşık konum, cihaz veya uygulama tanımlayıcıları, reklam gösterimleri, tıklamalar, video izleme bilgileri, performans ve çökme kayıtlarını işleyebilir. Bu bilgiler reklam sunumu, reklam performansının ölçülmesi, analiz, güvenlik ve hata giderme için kullanılabilir. Üçüncü taraf kayıtları ilgili sağlayıcının saklama politikalarına tabidir.</p>
+        <p>Google UMP, ayarlara ve bölgeye göre gizlilik seçenekleri sunar. Uygulama reklam isteği göndermeden önce UMP durumunu kontrol eder. Google tercih formu sunduğunda <strong>Gizlilik ve KVKK → Reklam tercihleri → Google reklam gizliliği tercihleri</strong> yolundan seçimlerinizi değiştirebilirsiniz. Fotoğraf analizi için verilen izin reklamları kapsamaz.</p>
+        <p><a href="https://policies.google.com/technologies/partner-sites?hl=tr">Google’ın uygulamalardan aldığı bilgileri nasıl kullandığını inceleyin</a>.</p>
         <h3>KVKK m. 9 uyarınca uygulanacak hukuk</h3>
         <p>6698 sayılı Kanun'un 9. maddesi, kişisel verilerin yurt dışına aktarımı için ayrı şartlar öngörür. Uygun bir yeterlilik kararı ve ilgili işleme şartları varsa bu yol değerlendirilebilir. Yeterlilik kararı yoksa Kanun'un öngördüğü koşulların yanı sıra uygun güvencelerden birinin sağlanması gerekir. Uygun güvence yöntemlerinden biri Kurulca yayımlanan standart sözleşmedir; imzalanması durumunda beş iş günü içinde Kuruma bildirilmesi gerekir.</p>
         <p>Yeterlilik kararı ve uygun güvence bulunmadığında Kanun'un 9/6. maddesindeki istisnai yollar ancak <strong>arızi</strong> aktarımlarda ve kanunda belirtilen koşullarla uygulanabilir. Bu kapsamda yer alan, muhtemel riskler hakkında bilgilendirmeye dayalı açık rıza yolu, sürekli çalışan bir yapay zekâ hizmetinin düzenli kişisel veri aktarımı için kendiliğinden genel izin oluşturmaz.</p>
@@ -237,8 +243,7 @@
             <li>Verilerin aktarıldığı üçüncü kişileri öğrenebilir.</li>
             <li>Eksik veya yanlış verilerin düzeltilmesini isteyebilir.</li>
             <li>Kanuni şartlar kapsamında silme veya yok etme talebinde bulunabilir.</li>
-            <li>Düzeltme ve silme işlemlerinin ilgili üçüncü kişilere bildirilmesini isteyebilir.</li>
-            <li>Münhasıran otomatik analiz sonucunda aleyhine bir sonuç doğmasına itiraz edebilir.</li>
+            <li>Düzeltme ve silme işlemlerinin ilgili üçüncü kişilere bildirilmesini isteyebilir.</li>            <li>Münhasıran otomatik analiz sonucunda aleyhine bir sonuç doğmasına itiraz edebilir.</li>
             <li>Kanuna aykırı işleme nedeniyle oluşan zararın giderilmesini talep edebilir.</li>
         </ul>
 
